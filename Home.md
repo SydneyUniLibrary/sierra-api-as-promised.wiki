@@ -28,6 +28,16 @@ See [[API design]]
 
 
 
+## Authentication and bearer tokens
+
+sierra-api-as-promised will take care of authenicating using `SIERRA_API_KEY` and `SIERRA_API_SECRET`
+and obtaining a bearer token on your behalf. It will do this when you make the first API call.
+It will reuse the bearer token until it expires, typically after 1 hour.
+After the bearer token expires, the next API call will reauthenticate and obtain a new bearer token.
+
+
+
+
 ## Promises
 
 sierra-api-as-promised uses [request-promise-any](https://github.com/request/request-promise-any) to make the Sierra API requests. request-promise-any in turn uses [promise-any](https://github.com/kevinbeaty/any-promise) to control which Promise library will be used. By default, the native ES6 promise library is used. By other Promise libraries, such as [bluebird](http://bluebirdjs.com/) can be used. [The promise-any documentation](https://github.com/kevinbeaty/any-promise) shows how to use a specific Promise library.
