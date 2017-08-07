@@ -100,7 +100,7 @@ Notice that the required attributes on the JSON body parameter have become posit
 
 ### Example: POST /v4/patrons/ Create a patron record
 
-This operation only has a JSON body parameter. The JSON body parameter is complex, with arrays and sub-objects. The attributes still become parameters of the function, but the parameter values not simply be strings.
+This operation only has a JSON body parameter. The JSON body parameter is complex, with arrays and sub-objects. The attributes still become parameters of the function, but the parameter values will not simply be strings.
 
 The ECMAScript function for this is:
 
@@ -126,10 +126,7 @@ let patronLink = await sierraAPI.patrons.createPatron({
     },
   ],
   phones: [
-    {
-      number: '555-123-4567',
-      type: 'p'
-    },
+    { number: '555-123-4567', type: 'p' },
   ],
   pin: '1111',
   barcodes: [ '0987654321' ],
