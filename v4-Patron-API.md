@@ -27,8 +27,8 @@ PUT    | /v4/patrons/{id}                           | Update the Patron record  
 DELETE | /v4/patrons/{id}                           | Delete a patron record                               |
 GET    | /v4/patrons/{id}/checkouts                 | Get checkout data for a single patron record         | getPatronCheckouts
 GET    | /v4/patrons/{id}/checkouts/history         | Get checkout/read history for a single patron record |
-GET    | /v4/patrons/{id}/fines                     | Get the fines data for a single patron record        |
-GET    | /v4/patrons/{id}/holds                     | Get the holds data for a single patron record        |
+GET    | /v4/patrons/{id}/fines                     | Get the fines data for a single patron record        | getPatronFines
+GET    | /v4/patrons/{id}/holds                     | Get the holds data for a single patron record        | getPatronHolds
 DELETE | /v4/patrons/{id}/holds                     | Cancel all holds for the specified patron            |
 POST   | /v4/patrons/{id}/holds/requests            | Place a new hold request                             |
 
