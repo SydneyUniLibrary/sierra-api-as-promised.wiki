@@ -14,7 +14,7 @@ GET    | /v4/patrons/                               | Get a list of patrons     
 POST   | /v4/patrons/                               | Create a patron record                               |
 GET    | /v4/patrons/checkouts/{checkoutId}         | Get a checkout by checkout ID                        | getCheckout
 POST   | /v4/patrons/checkouts/{checkoutId}/renewal | Request to renew a checkout                          | renewCheckout
-GET    | /v4/patrons/find                           | Get a patron by barcode                              |
+GET    | /v4/patrons/find                           | Get a patron by barcode                              | findByBarcode
 GET    | /v4/patrons/fines/{fineId}                 | Get a fine record by fine ID                         |
 GET    | /v4/patrons/holds/{holdId}                 | Get a hold record by hold ID                         |
 PUT    | /v4/patrons/holds/{holdId}                 | Modify a hold                                        |
