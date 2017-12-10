@@ -7,8 +7,6 @@ sierra-api-as-promised implements access to Sierra API version 4.
 
 ## Sierra API version 4
 
-You can access Sierra API version 4 via `require('@sydneyunilibrary/sierra-api-as-promised').v4`.
-
 * [[The Acquisitions API|v4 Acquisitions API]]
 * [[The Authority API|v4 Authority API]]
 * [[The Bib API|v4 Bib API]]
@@ -17,6 +15,20 @@ You can access Sierra API version 4 via `require('@sydneyunilibrary/sierra-api-a
 * [[The Item API|v4 Item API]]
 * [[The Orders API|v4 Orders API]]
 * [[The Patron API|v4 Patron API]]
+
+
+
+
+## Sierra API version 5
+
+* [[The Acquisitions API|v5 Acquisitions API]]
+* [[The Authority API|v5 Authority API]]
+* [[The Bib API|v5 Bib API]]
+* [[The Branch API|v5 Branch API]]
+* [[The Info API|v5 Info API]]
+* [[The Item API|v5 Item API]]
+* [[The Orders API|v5 Orders API]]
+* [[The Patron API|v5 Patron API]]
 
 
 
