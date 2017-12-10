@@ -27,14 +27,14 @@ POST   | /v5/patrons/validate                       | Validate patron by barcode
 GET    | /v5/patrons/{id}                           | Get a patron by record ID                               | getPatron
 PUT    | /v5/patrons/{id}                           | Update the Patron record                                | updatePatron
 DELETE | /v5/patrons/{id}                           | Delete a patron record                                  | deletePatron
-GET    | /v5/patrons/{id}/checkouts                 | Get checkout data for a single patron record            | getCheckoutsForPatron
-GET    | /v5/patrons/{id}/checkouts/history         | Get checkout/read history for a single patron record    | getCheckoutHistroyForPatron
-GET    | /v5/patrons/{id}/fines                     | Get the fines data for a single patron record           | getFinesForPatron
-GET    | /v5/patrons/{id}/holds                     | Get the holds data for a single patron record           | getHoldsForPatron
+GET    | /v5/patrons/{id}/checkouts                 | Get checkout data for a single patron record            | listCheckoutsForPatron
+GET    | /v5/patrons/{id}/checkouts/history         | Get checkout/read history for a single patron record    | listCheckoutHistroyForPatron
+GET    | /v5/patrons/{id}/fines                     | Get the fines data for a single patron record           | listFinesForPatron
+GET    | /v5/patrons/{id}/holds                     | Get the holds data for a single patron record           | listHoldsForPatron
 DELETE | /v5/patrons/{id}/holds                     | Cancel all holds for the specified patron               | deleteAllHoldsForPatron
 POST   | /v5/patrons/{id}/holds/requests            | Place a new hold request                                | createHold
 
-(\*1) ```findPatronWithBarcode``` is maintained for backwards-compatibility with v4. It calls ```findPatron``` give ```b``` for ```varFieldTag```.
+(\*1) ```findPatronWithBarcode``` is maintained for backwards-compatibility with v4. 
 
 
 ## Changes from The Patron API (v4)
