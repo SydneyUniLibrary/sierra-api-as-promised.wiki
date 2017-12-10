@@ -25,9 +25,9 @@ POST   | /v4/patrons/validate                       | Validate patron by barcode
 GET    | /v4/patrons/{id}                           | Get a patron by record ID                            | getPatron
 PUT    | /v4/patrons/{id}                           | Update the Patron record                             | updatePatron
 DELETE | /v4/patrons/{id}                           | Delete a patron record                               | deletePatron
-GET    | /v4/patrons/{id}/checkouts                 | Get checkout data for a single patron record         | getCheckoutsForPatron
-GET    | /v4/patrons/{id}/checkouts/history         | Get checkout/read history for a single patron record | getCheckoutHistroyForPatron
-GET    | /v4/patrons/{id}/fines                     | Get the fines data for a single patron record        | getFinesForPatron
-GET    | /v4/patrons/{id}/holds                     | Get the holds data for a single patron record        | getHoldsForPatron
+GET    | /v4/patrons/{id}/checkouts                 | Get checkout data for a single patron record         | listCheckoutsForPatron
+GET    | /v4/patrons/{id}/checkouts/history         | Get checkout/read history for a single patron record | listCheckoutHistroyForPatron
+GET    | /v4/patrons/{id}/fines                     | Get the fines data for a single patron record        | listFinesForPatron
+GET    | /v4/patrons/{id}/holds                     | Get the holds data for a single patron record        | listHoldsForPatron
 DELETE | /v4/patrons/{id}/holds                     | Cancel all holds for the specified patron            | deleteAllHoldsForPatron
 POST   | /v4/patrons/{id}/holds/requests            | Place a new hold request                             | createHold
