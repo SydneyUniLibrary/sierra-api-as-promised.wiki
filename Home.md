@@ -1,6 +1,6 @@
 # sierra-api-as-promised
 
-sierra-api-as-promised implements access to Sierra API version 4.
+sierra-api-as-promised implements access to Sierra API versions 4 and 5.
 
 
 
